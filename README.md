@@ -1,8 +1,9 @@
 # README: Sales Prediction using Python
 
-## Author: Hetanshi Acharya
+## Author: Adarsh Singh Rajawat
 
-## Batch: July
+## Batch: August
+
 
 ## Domain: Data Science
 
